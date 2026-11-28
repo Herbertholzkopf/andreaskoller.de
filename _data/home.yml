@@ -14,21 +14,23 @@ de:
       text: Kunden, Lieferanten und Kontakte legen Sie einmal an. Dokumente aus allen Programmen landen revisionssicher im zentralen Archiv.
     - title: Mit einem Klick wechseln
       text: Über den App-Umschalter oben links springen Sie in jedem Programm direkt zum nächsten.
-    - title: Läuft bei Ihnen
-      text: Die Programme laufen auf Ihrem eigenen Server. Ihre Daten bleiben im Haus.
+    - title: Souveränität und Datenschutz
+      text: Die Programme laufen auf Ihrer eigenen Hardware. Ihre Daten bleiben im Haus – ohne Abhängigkeit von fremden Clouds.
   ai:
     eyebrow: Künstliche Intelligenz
-    title: KI in jedem Programm – nach Ihren Regeln.
+    title: KI in jedem Programm – souverän und nach Ihren Regeln.
     text: >-
-      Jedes Programm hat einen KI-Chat, der mit den Funktionen des Programms arbeitet. In Werner sucht die KI
-      zum Beispiel passende Dokumente heraus, fasst sie zusammen und schlägt Aufgaben oder nächste Schritte vor.
+      Jedes Programm bringt KI-Funktionen mit, die direkt mit seinen Daten und Funktionen arbeiten. In Werner sucht
+      die KI zum Beispiel passende Dokumente heraus, fasst sie zusammen und schlägt Aufgaben oder nächste Schritte vor.
     points:
-      - title: Einmal eingerichtet
-        text: API-Schlüssel und Modelle hinterlegen Sie zentral in Werner – alle Programme nutzen sie mit.
+      - title: Einmal hinterlegt
+        text: API-Schlüssel und Modelle hinterlegen Sie einmal zentral – alle Programme nutzen sie, und die Kosten laufen gesammelt über einen Zugang.
+      - title: Frei in der Wahl
+        text: Sie sind an keinen Anbieter gebunden und können jederzeit wechseln – oder für verschiedene Aufgaben verschiedene Modelle nutzen.
       - title: Datenhoheit
         text: Mit IONOS (Rechenzentren in Deutschland, BSI C5, keine Speicherung der Inhalte) oder STACKIT bleiben Ihre Daten in Deutschland, mit lokalen Modellen sogar im eigenen Netzwerk.
       - title: Vertrauliches bleibt vertraulich
-        text: Ist ein Dokument als vertraulich markiert, arbeitet der Chat damit nur noch mit Modellen weiter, die Sie dafür freigegeben haben.
+        text: Ist ein Dokument als vertraulich markiert, arbeitet die KI damit nur noch mit Modellen weiter, die Sie dafür freigegeben haben.
     providers_title: Sie wählen den Anbieter
     groups:
       - label: International
@@ -62,21 +64,23 @@ en:
       text: Create customers, suppliers and contacts once. Documents from every product are stored in the central archive in an audit-proof way.
     - title: Switch with one click
       text: The app switcher in the top left takes you straight from one product to the next.
-    - title: Runs on your premises
-      text: The products run on your own server. Your data stays in-house.
+    - title: Sovereignty and privacy
+      text: The products run on your own hardware. Your data stays in-house – with no dependence on third-party clouds.
   ai:
     eyebrow: Artificial intelligence
-    title: AI in every product – on your terms.
+    title: AI in every product – sovereign and on your terms.
     text: >-
-      Every product has an AI chat that works with the product’s own features. In Werner, for example, the AI
-      finds relevant documents, summarises them and suggests tasks or next steps.
+      Every product comes with AI features that work directly with its data and functions. In Werner, for example,
+      the AI finds relevant documents, summarises them and suggests tasks or next steps.
     points:
       - title: Set up once
-        text: Store API keys and models centrally in Werner – every product uses them.
+        text: Store API keys and models once, centrally – every product uses them, and costs are billed together through one account.
+      - title: Free to choose
+        text: You are not tied to any provider and can switch at any time – or use different models for different tasks.
       - title: Data sovereignty
         text: With IONOS (data centres in Germany, BSI C5, no storage of content) or STACKIT your data stays in Germany – with local models it even stays on your own network.
       - title: Confidential stays confidential
-        text: Once a document is marked as confidential, the chat only continues with models you have approved for confidential data.
+        text: Once a document is marked as confidential, the AI only continues with models you have approved for confidential data.
     providers_title: You choose the provider
     groups:
       - label: International

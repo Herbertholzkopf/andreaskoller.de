@@ -1,32 +1,49 @@
 ---
 layout: app
 app: mail-archiv
-title: Mail Archiv – Support
+title: Mail Archiv – Hilfe und Kontakt
 alt: /en/apps/mail-archiv/
-description: Mail Archiv ist eine App für iPhone und iPad, mit der Sie Ihr E-Mail-Archiv auf einem MailStore Server durchsuchen und lesen. Support und Datenschutz.
+description: Mail Archiv durchsucht E-Mail-Archive auf einem MailStore Server – auf iPhone, iPad und Mac. Hilfe, häufige Fragen, Kontakt und Datenschutz.
 ---
-<p class="lead">Mit Mail Archiv durchsuchen und lesen Sie Ihr E-Mail-Archiv auf einem MailStore Server – direkt verbunden mit Ihrem Server, ohne Umweg über fremde Server.</p>
-
-<section>
-  <h2 class="eyebrow">Voraussetzungen</h2>
-  <ul class="checklist">
-    <li>iPhone oder iPad</li>
-    <li>Zugang zu einem MailStore Server – im Firmennetz, per VPN oder über das Internet</li>
-    <li>Ihre Anmeldedaten für MailStore</li>
-  </ul>
-</section>
+<p class="lead">Mail Archiv durchsucht E-Mail-Archive auf einem MailStore® Server – auf iPhone, iPad und Mac, auch mehrere Server gleichzeitig.</p>
 
 <section>
   <div class="contact">
-    <h2>Support</h2>
-    <p>Fragen, Probleme oder Ideen? Schreiben Sie mir eine E-Mail. Bitte senden Sie keine Passwörter oder anderen Zugangsdaten mit.</p>
+    <h2>Kontakt</h2>
+    <p>Fragen, Fehler oder Wünsche? Schreiben Sie mir eine E-Mail. Bitte senden Sie keine Kennwörter oder anderen Zugangsdaten mit.</p>
     <a class="button" href="mailto:kontakt@andreaskoller.de?subject=Mail%20Archiv">kontakt@andreaskoller.de</a>
   </div>
 </section>
 
 <section>
-  <h2 class="eyebrow">Datenschutz</h2>
-  <p>Mail Archiv erfasst keine Daten. Alles Weitere steht in der <a href="/apps/mail-archiv/datenschutz/">Datenschutzerklärung der App</a>.</p>
+  <h2 class="eyebrow">Häufige Fragen</h2>
+  <div class="faq">
+    <details>
+      <summary>Was brauche ich?</summary>
+      <p>Einen erreichbaren MailStore Server mit aktiviertem Web Access und ein Benutzerkonto. Ohne Server lernen Sie die App mit „Demo ohne Server ausprobieren“ auf dem Startbildschirm kennen.</p>
+    </details>
+    <details>
+      <summary>Welche Adresse trage ich ein?</summary>
+      <p>Die Adresse, unter der Sie den Web Access im Browser öffnen, z.&nbsp;B. <code>https://archiv.firma.de</code>. Bei MailStore Service Providern gehört der Pfad dazu, z.&nbsp;B. <code>https://archiv.anbieter.de/kundenname</code>.</p>
+    </details>
+    <details>
+      <summary>Die Anmeldung mit Microsoft schlägt fehl.</summary>
+      <p>In der App unter <em>Einstellungen › Hilfe und Einrichtung</em> steht, welche Umleitungs-URI in der App-Registrierung in Microsoft Entra ID eingetragen sein muss.</p>
+    </details>
+    <details>
+      <summary>Der Server ist durch Cloudflare Access oder Basic Auth geschützt.</summary>
+      <p>Tragen Sie beim Hinzufügen des Servers unter „Zusätzliche Authentifizierung“ die Zugangsdaten ein.</p>
+    </details>
+    <details>
+      <summary>Interner Server mit eigenem Zertifikat oder Zugriff über VPN</summary>
+      <p>Bei „Verbindung prüfen“ können Sie ein selbst signiertes Zertifikat nach Prüfung bestätigen. Wird der interne Name unterwegs nicht aufgelöst, können Sie eine feste IP-Adresse hinterlegen.</p>
+    </details>
+  </div>
 </section>
 
-<p class="fineprint">Mail Archiv ist ein unabhängiges Produkt und steht in keiner Verbindung zur MailStore Software GmbH. „MailStore“ ist eine Marke der MailStore Software GmbH.</p>
+<section>
+  <h2 class="eyebrow">Datenschutz</h2>
+  <p>Mail Archiv erfasst keine Daten: keine Werbung, keine Analyse, keine Übertragung an den Entwickler. Alles Weitere steht in der <a href="/apps/mail-archiv/datenschutz/">Datenschutzerklärung der App</a>.</p>
+</section>
+
+<p class="fineprint">Mail Archiv ist eine unabhängige App und steht in keiner Verbindung zur MailStore Software GmbH. MailStore® ist eine eingetragene Marke der MailStore Software GmbH, ein Unternehmen von OpenText.</p>

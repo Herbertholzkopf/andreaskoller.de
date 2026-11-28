@@ -3,9 +3,9 @@ title: Datenschutz – Mail Archiv
 alt: /en/apps/mail-archiv/privacy/
 ---
 <h1>Datenschutzerklärung für die App „Mail Archiv“</h1>
-<p class="stand">für iPhone und iPad · Stand: 28. November 2026</p>
+<p class="stand">für iPhone, iPad und Mac · Stand: 28. November 2026</p>
 
-<p class="note">Kurz gesagt: Mail Archiv erfasst keine Daten. Die App verbindet sich direkt mit dem MailStore Server, den Sie angeben. Ich betreibe keinen eigenen Server, an den die App Daten sendet, und es sind keine Analyse-, Werbe- oder Tracking-Dienste eingebaut.</p>
+<p class="note">Kurz gesagt: Mail Archiv erfasst keine Daten. Die App verbindet sich nur mit den Servern, die Sie selbst eintragen. Sie enthält keine Werbung, keine Analyse- oder Tracking-Werkzeuge und sendet nichts an Server des Entwicklers.</p>
 
 <h2>1. Verantwortlicher</h2>
 <address>
@@ -16,42 +16,62 @@ alt: /en/apps/mail-archiv/privacy/
 </address>
 
 <h2>2. Was die App macht</h2>
-<p>Mail Archiv ist ein Client für MailStore Server. Mit der App durchsuchen Sie Ihr E-Mail-Archiv auf einem MailStore Server und lesen die E-Mails darin. Den Server betreibt in der Regel Ihr Unternehmen bzw. Ihr Arbeitgeber, Ihr IT-Dienstleister oder Sie selbst.</p>
+<p>Mit Mail Archiv durchsuchen Sie E-Mail-Archive auf einem oder mehreren MailStore Servern und lesen die E-Mails darin. Die App nutzt dafür den Web Access des Servers. Den Server betreibt in der Regel Ihr Unternehmen bzw. Ihr Arbeitgeber, Ihr IT-Dienstleister oder Sie selbst.</p>
 
 <h2>3. Keine Datenerfassung durch mich</h2>
-<p>Ich als Entwickler erhalte keine Daten aus der App. Insbesondere:</p>
+<p>Ich als Entwickler erhalte keine Daten aus der App:</p>
 <ul>
   <li>Die App sendet keine Daten an mich oder an Server, die ich betreibe.</li>
   <li>Es gibt kein Benutzerkonto bei mir.</li>
-  <li>Die App enthält keine Analyse-, Absturz-, Werbe- oder Tracking-Werkzeuge und keine Software-Bibliotheken von Drittanbietern, die Daten erheben.</li>
+  <li>Die App enthält keine Werbung, keine Analyse-, Absturz- oder Tracking-Werkzeuge und keine Software-Bibliotheken von Drittanbietern, die Daten erheben.</li>
   <li>Es findet kein Tracking im Sinne von Apples „App Tracking Transparency“ statt.</li>
 </ul>
 
-<h2>4. Verbindung zu Ihrem MailStore Server</h2>
-<p>Damit die App funktioniert, verbindet sie sich direkt von Ihrem Gerät aus mit dem MailStore Server, dessen Adresse Sie eingeben – im Firmennetz, über VPN oder über das Internet. Dabei werden an diesen Server übertragen:</p>
+<h2>4. Verbindung zu Ihren Servern</h2>
+<p>Die App verbindet sich direkt von Ihrem Gerät aus mit den Servern, deren Adresse Sie eintragen – im Firmennetz, über VPN oder über das Internet, gegebenenfalls über Cloudflare Access oder einen Reverse Proxy davor. Dabei werden zwischen Ihrem Gerät und diesem Server übertragen:</p>
 <ul>
-  <li>Ihre Anmeldedaten (Benutzername und Passwort),</li>
-  <li>Ihre Suchanfragen und die E-Mails, die Sie öffnen,</li>
+  <li>Ihre Anmeldedaten und gegebenenfalls zusätzliche Zugangsdaten (z.&nbsp;B. für Cloudflare Access oder Basic Auth),</li>
+  <li>Ihre Suchanfragen und die E-Mails, die Sie öffnen, samt Anhängen,</li>
   <li>technische Verbindungsdaten wie die IP-Adresse Ihres Geräts.</li>
 </ul>
 <p>Die Verbindung ist per TLS (HTTPS) verschlüsselt. Verwendet Ihr Server ein selbst signiertes Zertifikat, zeigt die App es Ihnen an und verbindet sich erst, nachdem Sie es bestätigt haben.</p>
-<p>Verantwortlich für die Verarbeitung auf dem MailStore Server ist dessen Betreiber, nicht ich. Welche Daten dort protokolliert oder gespeichert werden, erfahren Sie bei diesem Betreiber.</p>
-<p>Mail Archiv ist ein unabhängiges Produkt. Es wird nicht von der MailStore Software GmbH entwickelt, unterstützt oder vertrieben. „MailStore“ ist eine Marke der MailStore Software GmbH.</p>
+<p>Verantwortlich für die Verarbeitung auf dem Server ist dessen Betreiber, nicht ich. Welche Daten dort protokolliert oder gespeichert werden, erfahren Sie bei diesem Betreiber.</p>
 
-<h2>5. Daten auf Ihrem Gerät und in iCloud</h2>
-<p>Damit Sie sich nicht jedes Mal neu anmelden müssen, speichert die App Ihre Verbindungseinstellungen (z.&nbsp;B. Serveradresse und Benutzername) auf Ihrem Gerät und Ihr Passwort im iOS-Schlüsselbund. E-Mails lädt die App nur zur Anzeige vom Server.</p>
-<p>Je nach den Einstellungen in der App und auf Ihrem Gerät können diese Daten über den <strong>iCloud-Schlüsselbund</strong> mit Ihren anderen Apple-Geräten abgeglichen und mit dem <strong>iCloud-Backup</strong> gesichert werden. Das übernimmt Apple unter Ihrer Apple-ID; ich habe darauf keinen Zugriff. Sie können beides in den iOS-Einstellungen unter Ihrem Namen › iCloud ausschalten.</p>
-<p>Wenn Sie die App löschen, werden die gespeicherten Einstellungen von Ihrem Gerät entfernt. Einträge im iCloud-Schlüsselbund können Sie in der App „Passwörter“ löschen.</p>
+<h2>5. Anmeldung mit Microsoft Entra ID</h2>
+<p>Nutzt Ihr Server die Anmeldung mit Microsoft, öffnet die App die Anmeldeseite von Microsoft. Dabei gelten die Datenschutzbestimmungen von Microsoft bzw. Ihrer Organisation; ich erhalte keine Daten aus dieser Anmeldung.</p>
 
-<h2>6. App Store und Absturzberichte von Apple</h2>
-<p>Wenn Sie die App herunterladen, verarbeitet Apple Daten wie Ihre Apple-ID und Kaufinformationen. Dafür ist Apple verantwortlich; es gilt die <a href="https://www.apple.com/de/legal/privacy/" rel="noopener">Datenschutzrichtlinie von Apple</a>.</p>
-<p>Wenn Sie in den iOS-Einstellungen zugestimmt haben, Analysedaten mit App-Entwicklern zu teilen, stellt Apple mir anonymisierte Absturz- und Nutzungsstatistiken bereit. Diese lassen keinen Rückschluss auf Ihre Person zu. Sie können die Freigabe jederzeit unter <em>Einstellungen › Datenschutz &amp; Sicherheit › Analyse &amp; Verbesserungen</em> ausschalten.</p>
+<h2>6. Daten auf Ihrem Gerät</h2>
+<p>Auf Ihrem Gerät speichert die App:</p>
+<ul>
+  <li>die Liste Ihrer Server (Adresse, Name, Farbe, Benutzername),</li>
+  <li>die Einstellungen der App,</li>
+  <li>wenn Sie es wünschen, Kennwörter und zusätzliche Zugangsdaten – verschlüsselt im Schlüsselbund des Geräts.</li>
+</ul>
+<p>Diese Daten sind Teil der Gerätesicherung (iCloud-Backup bzw. Sicherung am Computer). Sie löschen sie, indem Sie einen Server in der App entfernen oder die App löschen.</p>
 
-<h2>7. Support per E-Mail</h2>
-<p>Wenn Sie mir eine E-Mail schreiben, verarbeite ich Ihre Nachricht, um Ihr Anliegen zu beantworten. Einzelheiten stehen in der <a href="/datenschutz/">Datenschutzerklärung der Website</a>, Abschnitt „Kontakt per E-Mail“. Bitte senden Sie mir keine Zugangsdaten zu Ihrem Server.</p>
+<h2>7. Optional: Sichern in iCloud</h2>
+<p>Schalten Sie in den Einstellungen der App „In iCloud sichern“ ein, werden die Serverliste über iCloud und die Kennwörter über den iCloud-Schlüsselbund mit Ihren anderen Geräten mit derselben Apple-ID abgeglichen. Das übernimmt Apple; es gilt die <a href="https://www.apple.com/de/legal/privacy/" rel="noopener">Datenschutzrichtlinie von Apple</a>. Ich habe darauf keinen Zugriff. Ohne diesen Schalter bleiben die Daten auf dem jeweiligen Gerät.</p>
 
-<h2>8. Ihre Rechte</h2>
-<p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15 bis 21 DSGVO) sowie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO). Da ich über die App keine Daten erhalte, kann ich zu Daten auf Ihrem MailStore Server keine Auskunft geben – wenden Sie sich dafür an dessen Betreiber.</p>
+<h2>8. Kamera, Siri, Widgets und Kurzbefehle</h2>
+<ul>
+  <li><strong>Kamera:</strong> Die App nutzt die Kamera nur, wenn Sie einen QR-Code zur Einrichtung scannen. Bilder werden weder gespeichert noch übertragen.</li>
+  <li><strong>Siri, Widgets und Kurzbefehle:</strong> Suchbegriffe, die Sie Siri oder einem Kurzbefehl nennen, verarbeitet Apple und übergibt sie an die App, um die Suche zu starten.</li>
+</ul>
 
-<h2>9. Änderungen</h2>
+<h2>9. App Store und Absturzberichte von Apple</h2>
+<p>Wenn Sie die App herunterladen, verarbeitet Apple Daten wie Ihre Apple-ID und Kaufinformationen. Dafür ist Apple verantwortlich.</p>
+<p>Wenn Sie in den Einstellungen Ihres Geräts zugestimmt haben, Analysedaten mit App-Entwicklern zu teilen, stellt Apple mir anonymisierte Absturz- und Nutzungsstatistiken bereit. Diese lassen keinen Rückschluss auf Ihre Person zu. Sie können die Freigabe jederzeit unter <em>Einstellungen › Datenschutz &amp; Sicherheit › Analyse &amp; Verbesserungen</em> ausschalten.</p>
+
+<h2>10. Weitergabe</h2>
+<p>Daten gehen nicht an mich und nicht an Dritte – außer an die oben genannten Dienste, die Sie selbst nutzen: Ihren Server, Apple (iCloud, Siri) und gegebenenfalls Microsoft.</p>
+
+<h2>11. Support per E-Mail</h2>
+<p>Wenn Sie mir eine E-Mail schreiben, verarbeite ich Ihre Nachricht, um Ihr Anliegen zu beantworten. Einzelheiten stehen in der <a href="/datenschutz/">Datenschutzerklärung der Website</a>, Abschnitt „Kontakt per E-Mail“. Bitte senden Sie mir keine Kennwörter oder Zugangsdaten zu Ihrem Server.</p>
+
+<h2>12. Ihre Rechte</h2>
+<p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15 bis 21 DSGVO) sowie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO). Da ich über die App keine Daten erhalte, kann ich zu Daten auf Ihrem Archivserver keine Auskunft geben – wenden Sie sich dafür an dessen Betreiber.</p>
+
+<h2>13. Änderungen</h2>
 <p>Wenn sich die App so ändert, dass sie Daten anders verarbeitet, passe ich diese Datenschutzerklärung an. Es gilt die jeweils hier veröffentlichte Fassung.</p>
+
+<p class="fineprint">Mail Archiv ist eine unabhängige App und steht in keiner Verbindung zur MailStore Software GmbH. MailStore® ist eine eingetragene Marke der MailStore Software GmbH, ein Unternehmen von OpenText.</p>

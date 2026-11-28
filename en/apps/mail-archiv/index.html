@@ -1,32 +1,49 @@
 ---
 layout: app
 app: mail-archiv
-title: Mail Archiv – Support
+title: Mail Archiv – Help and contact
 alt: /apps/mail-archiv/
-description: Mail Archiv is an iPhone and iPad app for searching and reading your email archive on a MailStore Server. Support and privacy.
+description: Mail Archiv searches email archives on a MailStore Server – on iPhone, iPad and Mac. Help, FAQ, contact and privacy.
 ---
-<p class="lead">Mail Archiv lets you search and read your email archive on a MailStore Server – connected directly to your server, with no detour via third-party servers.</p>
-
-<section>
-  <h2 class="eyebrow">Requirements</h2>
-  <ul class="checklist">
-    <li>iPhone or iPad</li>
-    <li>Access to a MailStore Server – on the company network, via VPN or over the internet</li>
-    <li>Your MailStore login</li>
-  </ul>
-</section>
+<p class="lead">Mail Archiv searches email archives on a MailStore® Server – on iPhone, iPad and Mac, even several servers at once.</p>
 
 <section>
   <div class="contact">
-    <h2>Support</h2>
-    <p>Questions, problems or ideas? Send me an email. Please do not include passwords or other credentials.</p>
+    <h2>Contact</h2>
+    <p>Questions, bugs or ideas? Send me an email. Please do not include passwords or other credentials.</p>
     <a class="button" href="mailto:kontakt@andreaskoller.de?subject=Mail%20Archiv">kontakt@andreaskoller.de</a>
   </div>
 </section>
 
 <section>
-  <h2 class="eyebrow">Privacy</h2>
-  <p>Mail Archiv collects no data. For details, see the <a href="/en/apps/mail-archiv/privacy/">app’s privacy policy</a>.</p>
+  <h2 class="eyebrow">FAQ</h2>
+  <div class="faq">
+    <details>
+      <summary>What do I need?</summary>
+      <p>A reachable MailStore Server with Web Access enabled and a user account. Without a server, you can try the app with “Demo ohne Server ausprobieren” (try demo without server) on the start screen.</p>
+    </details>
+    <details>
+      <summary>Which address do I enter?</summary>
+      <p>The address you use to open Web Access in your browser, e.g. <code>https://archive.company.com</code>. For MailStore Service Providers, include the path, e.g. <code>https://archive.provider.com/customername</code>.</p>
+    </details>
+    <details>
+      <summary>Signing in with Microsoft fails.</summary>
+      <p>In the app under <em>Settings › Help and setup</em> you will find the redirect URI that must be entered in the app registration in Microsoft Entra ID.</p>
+    </details>
+    <details>
+      <summary>The server is protected by Cloudflare Access or Basic Auth.</summary>
+      <p>When adding the server, enter the credentials under “Additional authentication”.</p>
+    </details>
+    <details>
+      <summary>Internal server with its own certificate or access via VPN</summary>
+      <p>Under “Check connection” you can confirm a self-signed certificate after reviewing it. If the internal name cannot be resolved while you are away, you can store a fixed IP address.</p>
+    </details>
+  </div>
 </section>
 
-<p class="fineprint">Mail Archiv is an independent product and is not affiliated with MailStore Software GmbH. “MailStore” is a trademark of MailStore Software GmbH.</p>
+<section>
+  <h2 class="eyebrow">Privacy</h2>
+  <p>Mail Archiv collects no data: no advertising, no analytics, nothing sent to the developer. For details, see the <a href="/en/apps/mail-archiv/privacy/">app’s privacy policy</a>.</p>
+</section>
+
+<p class="fineprint">Mail Archiv is an independent app and is not affiliated with MailStore Software GmbH. MailStore® is a registered trademark of MailStore Software GmbH, an OpenText company.</p>

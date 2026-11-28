@@ -313,7 +313,7 @@ section { padding: 28px 0; }
 
 .how {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: 1fr;
   gap: 12px;
   list-style: none;
   margin: 0;
@@ -353,7 +353,7 @@ section { padding: 28px 0; }
 
 .products {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-template-columns: 1fr;
   gap: 12px;
   list-style: none;
   margin: 0;
@@ -385,6 +385,15 @@ section { padding: 28px 0; }
 }
 .contact h2 { font-size: 24px; letter-spacing: -0.02em; line-height: 1.25; margin: 0 0 8px; }
 .contact p { color: var(--muted); margin: 0 0 20px; }
+
+/* Raster: Programme 1 → 2 → 3 Spalten, „So hängt alles zusammen“ 1 → 2 Spalten */
+@media (min-width: 600px) {
+  .products { grid-template-columns: repeat(2, 1fr); }
+  .how { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 900px) {
+  .products { grid-template-columns: repeat(3, 1fr); }
+}
 
 /* ---------- Produkt- und App-Seiten ---------- */
 .product { padding-top: 24px; padding-bottom: 24px; }
@@ -427,6 +436,16 @@ section { padding: 28px 0; }
 }
 .mini-list a:hover { border-color: var(--accent); }
 .mini-list .icon { border-radius: 50%; }
+
+/* Häufige Fragen */
+.faq { display: grid; gap: 8px; }
+.faq details { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; }
+.faq summary { cursor: pointer; padding: 14px 18px; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--muted); font-weight: 600; font-size: 20px; line-height: 1; }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { margin: 0; padding: 0 18px 16px; color: var(--muted); }
+code { font-size: .9em; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 1px 5px; word-break: break-all; }
 
 /* ---------- Rechtstexte ---------- */
 .legal { padding-top: 24px; padding-bottom: 48px; }
