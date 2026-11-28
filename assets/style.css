@@ -199,6 +199,10 @@ section > h2 {
   padding: 0 4px;
 }
 
+.fineprint { color: var(--muted); font-size: 14px; }
+.products a { color: inherit; text-decoration: none; display: block; }
+.products li:has(a):hover { border-color: var(--accent); }
+
 /* Fußzeile */
 .site-footer {
   border-top: 1px solid var(--border);
