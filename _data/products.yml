@@ -15,27 +15,29 @@
   de:
     tagline: Dokumentenmanagement mit KI
     text: >-
-      Werner nimmt alle Dokumente auf – gescannt, hochgeladen oder per E-Mail –, erkennt den Text
-      und macht alles per Volltextsuche auffindbar. Gleichzeitig verwaltet Werner die Benutzer,
-      Kunden, Lieferanten und Kontakte, auf die alle anderen Programme zugreifen.
+      Werner ist das Gedächtnis Ihres Unternehmens. Dokumente, E-Mails und Belege – gescannt, hochgeladen,
+      per E-Mail empfangen oder von den anderen Programmen abgelegt – werden per Texterkennung durchsuchbar
+      und revisionssicher mit allen Versionen aufbewahrt. So wächst mit der Zeit die Wissensbasis Ihres Unternehmens.
     features:
-      - Dokumente aus Scanner, Upload und E-Mail-Eingang
+      - Dokumente aus Scanner, Upload, E-Mail-Eingang und den anderen Programmen
       - Texterkennung (OCR) und Volltextsuche
+      - Revisionssichere Ablage mit Versionen
       - Akten, Inboxen und Aufbewahrungsfristen
-      - KI-Chat – stellen Sie Fragen an Ihre Dokumente
-      - Zentrale Benutzer, Rechte und Kontakte für alle Programme
+      - KI-Chat – Dokumente finden, zusammenfassen und Aufgaben daraus ableiten
+      - Zentrale Benutzer, Rechte, Kontakte und KI-Modelle für alle Programme
   en:
     tagline: Document management with AI
     text: >-
-      Werner takes in every document – scanned, uploaded or received by email –, recognises the text
-      and makes everything findable through full-text search. It also manages the users, customers,
-      suppliers and contacts that all other products rely on.
+      Werner is your company’s memory. Documents, emails and receipts – scanned, uploaded, received by email
+      or filed by the other products – become searchable through text recognition and are kept audit-proof
+      with every version. Over time, this builds your company’s knowledge base.
     features:
-      - Documents from scanners, uploads and email inboxes
+      - Documents from scanners, uploads, email inboxes and the other products
       - Text recognition (OCR) and full-text search
+      - Audit-proof storage with versions
       - Files, inboxes and retention periods
-      - AI chat – ask questions about your documents
-      - Central users, permissions and contacts for all products
+      - AI chat – find documents, summarise them and turn them into tasks
+      - Central users, permissions, contacts and AI models for all products
 
 - id: renate
   name: Renate
@@ -56,6 +58,7 @@
       - Zahlungsabgleich
       - Kundenportal
       - Funktionen je Installation zu- und abschaltbar
+      - KI-Chat mit Zugriff auf die Funktionen von Renate
   en:
     tagline: Inventory and merchandise management
     text: >-
@@ -69,6 +72,7 @@
       - Payment reconciliation
       - Customer portal
       - Features can be switched on and off per installation
+      - AI chat with access to Renate’s features
 
 - id: manfred
   name: Manfred
@@ -88,6 +92,7 @@
       - Lizenzen und Zugänge
       - On- und Offboarding
       - Etikettendruck
+      - KI-Chat mit Zugriff auf die Funktionen von Manfred
   en:
     tagline: Asset management
     text: >-
@@ -100,6 +105,7 @@
       - Licences and access rights
       - On- and offboarding
       - Label printing
+      - AI chat with access to Manfred’s features
 
 - id: hildegard
   name: Hildegard

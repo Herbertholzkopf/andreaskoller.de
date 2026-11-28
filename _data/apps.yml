@@ -1,11 +1,11 @@
 # Apps für iPhone/iPad (eigenständig, nicht Teil der Plattform)
-- id: mail-archive
-  name: Mail Archive
+- id: mail-archiv
+  name: Mail Archiv
   color: "#0369a1"
   icon:
   de:
     tagline: Ihr MailStore-Archiv auf iPhone und iPad
-    url: /apps/mail-archive/
+    url: /apps/mail-archiv/
   en:
     tagline: Your MailStore archive on iPhone and iPad
-    url: /en/apps/mail-archive/
+    url: /en/apps/mail-archiv/

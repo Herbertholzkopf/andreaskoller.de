@@ -2,45 +2,95 @@ de:
   eyebrow: Software für den Büroalltag
   title: Eine Plattform für das ganze Büro.
   intro: >-
-    Dokumente, Kunden, Lager, Inventar und Aufgaben – in eigenen Programmen, die zusammenarbeiten.
-    Im Zentrum steht Werner, auf den alle anderen Programme zugreifen.
+    Dokumente, Kunden, Lager, Inventar und Aufgaben – in eigenen Programmen, die auf einer gemeinsamen
+    Datenbasis zusammenarbeiten und sich gut in Ihre bestehenden Systeme einbinden lassen.
   cta: Kontakt aufnehmen
   more_cta: Programme ansehen
   how_title: So hängt alles zusammen
   how:
     - title: Ein Konto für alles
-      text: Benutzer und Rechte werden zentral in Werner verwaltet – alle Programme nutzen dieselbe Anmeldung.
-    - title: Kontakte und Dokumente teilen
-      text: Kunden, Lieferanten und Kontakte legen Sie einmal an. Jedes Programm greift darauf zu, Belege landen automatisch im Archiv.
+      text: Benutzer und Rechte werden zentral verwaltet – alle Programme nutzen dieselbe Anmeldung.
+    - title: Gemeinsame Datenbasis
+      text: Kunden, Lieferanten und Kontakte legen Sie einmal an. Dokumente aus allen Programmen landen revisionssicher im zentralen Archiv.
     - title: Mit einem Klick wechseln
       text: Über den App-Umschalter oben links springen Sie in jedem Programm direkt zum nächsten.
     - title: Läuft bei Ihnen
       text: Die Programme laufen auf Ihrem eigenen Server. Ihre Daten bleiben im Haus.
+  ai:
+    eyebrow: Künstliche Intelligenz
+    title: KI in jedem Programm – nach Ihren Regeln.
+    text: >-
+      Jedes Programm hat einen KI-Chat, der mit den Funktionen des Programms arbeitet. In Werner sucht die KI
+      zum Beispiel passende Dokumente heraus, fasst sie zusammen und schlägt Aufgaben oder nächste Schritte vor.
+    points:
+      - title: Einmal eingerichtet
+        text: API-Schlüssel und Modelle hinterlegen Sie zentral in Werner – alle Programme nutzen sie mit.
+      - title: Datenhoheit
+        text: Mit IONOS (Rechenzentren in Deutschland, BSI C5, keine Speicherung der Inhalte) oder STACKIT bleiben Ihre Daten in Deutschland, mit lokalen Modellen sogar im eigenen Netzwerk.
+      - title: Vertrauliches bleibt vertraulich
+        text: Ist ein Dokument als vertraulich markiert, arbeitet der Chat damit nur noch mit Modellen weiter, die Sie dafür freigegeben haben.
+    providers_title: Sie wählen den Anbieter
+    groups:
+      - label: International
+        items: [Anthropic (Claude), OpenAI, Google Gemini]
+      - label: Europa
+        items: [IONOS AI Model Hub, STACKIT, Mistral AI]
+      - label: Im eigenen Netzwerk
+        items: [Ollama, llama.cpp, vLLM]
+    providers_note: Dazu jeder Dienst mit OpenAI-kompatibler Schnittstelle.
   products_title: Programme
   apps_title: Apps
-  contact_title: Fragen oder ein Projekt im Kopf?
-  contact_text: Schreiben Sie mir einfach eine E-Mail – ich melde mich in der Regel innerhalb von ein bis zwei Werktagen.
+  contact_title: Ihr Projekt im Kopf?
+  contact_text: >-
+    Viele dieser Programme sind aus Anfragen von Kunden entstanden. Sie lassen sich genau auf Ihren Betrieb
+    zuschneiden und bleiben trotzdem flexibel genug für andere Unternehmen. Auch die Anbindung an Ihre
+    bestehenden Systeme und Plattformen übernehme ich gern – sprechen Sie mich einfach an.
   diagram_label: "Werner in der Mitte, verbunden mit Renate, Manfred, Hildegard, Gertrud, Olaf und Norbert"
 en:
   eyebrow: Software for everyday office work
   title: One platform for the whole office.
   intro: >-
-    Documents, customers, stock, assets and tasks – in separate products that work together.
-    At the centre is Werner, which all other products build on.
+    Documents, customers, stock, assets and tasks – in separate products that share a common data foundation
+    and integrate well with the systems you already use.
   cta: Get in touch
   more_cta: See the products
   how_title: How it all fits together
   how:
     - title: One account for everything
-      text: Users and permissions are managed centrally in Werner – every product uses the same sign-in.
-    - title: Shared contacts and documents
-      text: Create customers, suppliers and contacts once. Every product can use them, and documents are archived automatically.
+      text: Users and permissions are managed centrally – every product uses the same sign-in.
+    - title: A shared data foundation
+      text: Create customers, suppliers and contacts once. Documents from every product are stored in the central archive in an audit-proof way.
     - title: Switch with one click
       text: The app switcher in the top left takes you straight from one product to the next.
     - title: Runs on your premises
       text: The products run on your own server. Your data stays in-house.
+  ai:
+    eyebrow: Artificial intelligence
+    title: AI in every product – on your terms.
+    text: >-
+      Every product has an AI chat that works with the product’s own features. In Werner, for example, the AI
+      finds relevant documents, summarises them and suggests tasks or next steps.
+    points:
+      - title: Set up once
+        text: Store API keys and models centrally in Werner – every product uses them.
+      - title: Data sovereignty
+        text: With IONOS (data centres in Germany, BSI C5, no storage of content) or STACKIT your data stays in Germany – with local models it even stays on your own network.
+      - title: Confidential stays confidential
+        text: Once a document is marked as confidential, the chat only continues with models you have approved for confidential data.
+    providers_title: You choose the provider
+    groups:
+      - label: International
+        items: [Anthropic (Claude), OpenAI, Google Gemini]
+      - label: Europe
+        items: [IONOS AI Model Hub, STACKIT, Mistral AI]
+      - label: On your own network
+        items: [Ollama, llama.cpp, vLLM]
+    providers_note: Plus any service with an OpenAI-compatible API.
   products_title: Products
   apps_title: Apps
-  contact_title: Questions or a project in mind?
-  contact_text: Just send me an email – I usually reply within one or two working days.
+  contact_title: Have a project in mind?
+  contact_text: >-
+    Many of these products started as customer requests. They can be tailored precisely to your business
+    while staying flexible enough for other companies. I am also happy to connect them to the systems and
+    platforms you already use – just get in touch.
   diagram_label: "Werner at the centre, connected to Renate, Manfred, Hildegard, Gertrud, Olaf and Norbert"

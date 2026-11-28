@@ -9,7 +9,7 @@ Produktseiten gibt es nur einmal als Vorlage.
 | Was | Datei |
 | --- | --- |
 | Programme (Name, Farbe, **Icon**, Texte DE/EN, **Screenshots**) | `_data/products.yml` |
-| Apps (Mail Archive) | `_data/apps.yml` |
+| Apps (Mail Archiv) | `_data/apps.yml` |
 | Texte der Startseite | `_data/home.yml` |
 | Texte der Oberfläche (Menü, Fußzeile …) | `_data/t.yml` |
 | Seitenrahmen, Sprachumschalter, App-Umschalter | `_layouts/base.html`, `_includes/switcher.html` |
@@ -33,8 +33,8 @@ Seite in der anderen Sprache; daraus baut der Umschalter DE/EN oben rechts seine
 | --- | --- |
 | `/` | `/en/` |
 | `/produkte/<id>/` | `/en/products/<id>/` |
-| `/apps/mail-archive/` (Support) | `/en/apps/mail-archive/` |
-| `/apps/mail-archive/datenschutz/` | `/en/apps/mail-archive/privacy/` |
+| `/apps/mail-archiv/` (Support) | `/en/apps/mail-archiv/` |
+| `/apps/mail-archiv/datenschutz/` | `/en/apps/mail-archiv/privacy/` |
 | `/impressum/` | `/en/legal-notice/` |
 | `/datenschutz/` | `/en/privacy/` |
 

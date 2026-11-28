@@ -13,8 +13,8 @@ de:
   screenshots: Screenshots
   screenshots_soon: Screenshots folgen in Kürze.
   platform: Teil der Plattform
-  hub_note: Werner ist das Zentrum der Plattform. Alle anderen Programme nutzen die Benutzer, Kontakte und Dokumente aus Werner.
-  spoke_note: Nutzt die zentrale Anmeldung, Kontakte und Dokumente aus Werner.
+  hub_note: Werner ist das Zentrum der Plattform. Die anderen Programme nutzen Benutzer, Kontakte und KI-Einstellungen aus Werner und legen ihre Dokumente hier ab.
+  spoke_note: Nutzt die zentrale Anmeldung, die Kontakte und die KI aus Werner und legt Dokumente dort revisionssicher ab.
   more: Weitere Programme
   contact_title: Interesse oder Fragen?
   contact_text: Schreiben Sie mir einfach eine E-Mail – ich melde mich in der Regel innerhalb von ein bis zwei Werktagen.
@@ -32,8 +32,8 @@ en:
   screenshots: Screenshots
   screenshots_soon: Screenshots coming soon.
   platform: Part of the platform
-  hub_note: Werner is the centre of the platform. All other products use the users, contacts and documents from Werner.
-  spoke_note: Uses the central sign-in, contacts and documents from Werner.
+  hub_note: Werner is the centre of the platform. The other products use its users, contacts and AI settings and store their documents here.
+  spoke_note: Uses the central sign-in, contacts and AI from Werner and stores documents there in an audit-proof way.
   more: More products
   contact_title: Interested or have a question?
   contact_text: Just send me an email – I usually reply within one or two working days.
