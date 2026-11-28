@@ -1,0 +1,46 @@
+de:
+  eyebrow: Software für den Büroalltag
+  title: Eine Plattform für das ganze Büro.
+  intro: >-
+    Dokumente, Kunden, Lager, Inventar und Aufgaben – in eigenen Programmen, die zusammenarbeiten.
+    Im Zentrum steht Werner, auf den alle anderen Programme zugreifen.
+  cta: Kontakt aufnehmen
+  more_cta: Programme ansehen
+  how_title: So hängt alles zusammen
+  how:
+    - title: Ein Konto für alles
+      text: Benutzer und Rechte werden zentral in Werner verwaltet – alle Programme nutzen dieselbe Anmeldung.
+    - title: Kontakte und Dokumente teilen
+      text: Kunden, Lieferanten und Kontakte legen Sie einmal an. Jedes Programm greift darauf zu, Belege landen automatisch im Archiv.
+    - title: Mit einem Klick wechseln
+      text: Über den App-Umschalter oben links springen Sie in jedem Programm direkt zum nächsten.
+    - title: Läuft bei Ihnen
+      text: Die Programme laufen auf Ihrem eigenen Server. Ihre Daten bleiben im Haus.
+  products_title: Programme
+  apps_title: Apps
+  contact_title: Fragen oder ein Projekt im Kopf?
+  contact_text: Schreiben Sie mir einfach eine E-Mail – ich melde mich in der Regel innerhalb von ein bis zwei Werktagen.
+  diagram_label: "Werner in der Mitte, verbunden mit Renate, Manfred, Hildegard, Gertrud, Olaf und Norbert"
+en:
+  eyebrow: Software for everyday office work
+  title: One platform for the whole office.
+  intro: >-
+    Documents, customers, stock, assets and tasks – in separate products that work together.
+    At the centre is Werner, which all other products build on.
+  cta: Get in touch
+  more_cta: See the products
+  how_title: How it all fits together
+  how:
+    - title: One account for everything
+      text: Users and permissions are managed centrally in Werner – every product uses the same sign-in.
+    - title: Shared contacts and documents
+      text: Create customers, suppliers and contacts once. Every product can use them, and documents are archived automatically.
+    - title: Switch with one click
+      text: The app switcher in the top left takes you straight from one product to the next.
+    - title: Runs on your premises
+      text: The products run on your own server. Your data stays in-house.
+  products_title: Products
+  apps_title: Apps
+  contact_title: Questions or a project in mind?
+  contact_text: Just send me an email – I usually reply within one or two working days.
+  diagram_label: "Werner at the centre, connected to Renate, Manfred, Hildegard, Gertrud, Olaf and Norbert"

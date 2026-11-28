@@ -1,0 +1,14 @@
+# GitHub Pages baut diese Seite automatisch mit Jekyll (kein eigener Build nötig).
+title: Andreas Koller
+url: https://andreaskoller.de
+lang: de
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+defaults:
+  - scope: { path: "" }
+    values: { layout: page, lang: de }
+  - scope: { path: "en" }
+    values: { lang: en }

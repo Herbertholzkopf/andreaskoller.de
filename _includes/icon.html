@@ -1,0 +1,6 @@
+{%- comment -%} Produkt-Icon: Bild, sobald `icon` gesetzt ist, sonst farbige Kachel mit Anfangsbuchstabe. {%- endcomment -%}
+{%- if include.p.icon -%}
+<img class="icon icon-{{ include.size | default: 'md' }}" src="{{ include.p.icon }}" alt="" width="48" height="48">
+{%- else -%}
+<span class="icon icon-{{ include.size | default: 'md' }}" style="--c: {{ include.p.color }}" aria-hidden="true">{{ include.p.name | slice: 0 }}</span>
+{%- endif -%}

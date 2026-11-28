@@ -1,0 +1,39 @@
+# Texte der Oberfläche je Sprache
+de:
+  home: Startseite
+  products: Programme
+  apps: Apps
+  imprint: Impressum
+  imprint_url: /impressum/
+  privacy: Datenschutz
+  privacy_url: /datenschutz/
+  products_url: /produkte/
+  switcher: Programme wechseln
+  features: Funktionen
+  screenshots: Screenshots
+  screenshots_soon: Screenshots folgen in Kürze.
+  platform: Teil der Plattform
+  hub_note: Werner ist das Zentrum der Plattform. Alle anderen Programme nutzen die Benutzer, Kontakte und Dokumente aus Werner.
+  spoke_note: Nutzt die zentrale Anmeldung, Kontakte und Dokumente aus Werner.
+  more: Weitere Programme
+  contact_title: Interesse oder Fragen?
+  contact_text: Schreiben Sie mir einfach eine E-Mail – ich melde mich in der Regel innerhalb von ein bis zwei Werktagen.
+en:
+  home: Home
+  products: Products
+  apps: Apps
+  imprint: Legal notice
+  imprint_url: /en/legal-notice/
+  privacy: Privacy
+  privacy_url: /en/privacy/
+  products_url: /en/products/
+  switcher: Switch product
+  features: Features
+  screenshots: Screenshots
+  screenshots_soon: Screenshots coming soon.
+  platform: Part of the platform
+  hub_note: Werner is the centre of the platform. All other products use the users, contacts and documents from Werner.
+  spoke_note: Uses the central sign-in, contacts and documents from Werner.
+  more: More products
+  contact_title: Interested or have a question?
+  contact_text: Just send me an email – I usually reply within one or two working days.

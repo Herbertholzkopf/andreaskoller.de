@@ -1,0 +1,73 @@
+{%- assign h = site.data.home[page.lang] -%}
+{%- assign t = site.data.t[page.lang] -%}
+{%- if page.lang == 'en' -%}{%- assign pbase = '/en/products/' -%}{%- else -%}{%- assign pbase = '/produkte/' -%}{%- endif -%}
+{%- assign hub = site.data.products | where: "hub", true | first -%}
+{%- assign spokes = site.data.products | where_exp: "p", "p.hub != true" -%}
+{%- comment -%} Positionen der Programme im Kreis um Werner (in % der Grafik), im Uhrzeigersinn ab oben. {%- endcomment -%}
+{%- assign xs = "50,82.9,82.9,50,17.1,17.1" | split: "," -%}
+{%- assign ys = "12,31,69,88,69,31" | split: "," -%}
+<main class="wrap wide">
+  <div class="hero hero-split">
+    <div>
+      <p class="eyebrow">{{ h.eyebrow }}</p>
+      <h1>{{ h.title }}</h1>
+      <p class="intro">{{ h.intro }}</p>
+      <div class="actions">
+        <a class="button" href="mailto:kontakt@andreaskoller.de">{{ h.cta }}</a>
+        <a class="button button-ghost" href="#programme">{{ h.more_cta }}</a>
+      </div>
+    </div>
+
+    <div class="eco" role="img" aria-label="{{ h.diagram_label }}">
+      <svg class="eco-lines" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="38" />
+        {%- for p in spokes limit: 6 %}
+        <line x1="50" y1="50" x2="{{ xs[forloop.index0] }}" y2="{{ ys[forloop.index0] }}" />
+        {%- endfor %}
+      </svg>
+      <a class="eco-node eco-hub" href="{{ pbase }}{{ hub.id }}/" style="left: 50%; top: 50%">
+        {% include icon.html p=hub size="xl" %}<span class="label">{{ hub.name }}</span>
+      </a>
+      {%- for p in spokes limit: 6 %}
+      <a class="eco-node" href="{{ pbase }}{{ p.id }}/" style="left: {{ xs[forloop.index0] }}%; top: {{ ys[forloop.index0] }}%">
+        {% include icon.html p=p size="md" %}<span class="label">{{ p.name }}</span>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+
+  <section>
+    <h2 class="eyebrow">{{ h.how_title }}</h2>
+    <ul class="how">
+      {%- for item in h.how %}
+      <li><strong>{{ item.title }}</strong><span>{{ item.text }}</span></li>
+      {%- endfor %}
+    </ul>
+  </section>
+
+  <section id="programme">
+    <h2 class="eyebrow">{{ h.products_title }}</h2>
+    <ul class="products">
+      {%- for p in site.data.products %}
+      <li><a href="{{ pbase }}{{ p.id }}/">{% include icon.html p=p size="md" %}<span><strong>{{ p.name }}</strong><em>{{ p[page.lang].tagline }}</em></span></a></li>
+      {%- endfor %}
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="eyebrow">{{ h.apps_title }}</h2>
+    <ul class="products">
+      {%- for a in site.data.apps %}
+      <li><a href="{{ a[page.lang].url }}">{% include icon.html p=a size="md" %}<span><strong>{{ a.name }}</strong><em>{{ a[page.lang].tagline }}</em></span></a></li>
+      {%- endfor %}
+    </ul>
+  </section>
+
+  <section>
+    <div class="contact">
+      <h2>{{ h.contact_title }}</h2>
+      <p>{{ h.contact_text }}</p>
+      <a class="button" href="mailto:kontakt@andreaskoller.de">kontakt@andreaskoller.de</a>
+    </div>
+  </section>
+</main>

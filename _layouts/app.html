@@ -1,0 +1,14 @@
+---
+layout: base
+---
+{%- assign a = site.data.apps | where: "id", page.app | first -%}
+<main class="wrap product">
+  <div class="product-head">
+    {% include icon.html p=a size="xl" %}
+    <div>
+      <h1>{{ a.name }}</h1>
+      <p class="tagline">{{ a[page.lang].tagline }}</p>
+    </div>
+  </div>
+  {{ content }}
+</main>

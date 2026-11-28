@@ -1,0 +1,206 @@
+# Alle Programme der Plattform. Reihenfolge = Reihenfolge auf der Website.
+#
+# icon:        Pfad zum Icon (z. B. /assets/icons/werner.svg). Leer = farbige Kachel mit Anfangsbuchstabe.
+# color:       Farbe der Kachel, solange es kein Icon gibt.
+# hub:         true = Zentrum der Plattform (Werner).
+# connected:   true = nutzt Anmeldung, Kontakte und Dokumente aus Werner.
+# screenshots: Liste von Bildern, z. B. - { src: /assets/screenshots/werner-1.png, de: "Bildunterschrift", en: "Caption" }
+
+- id: werner
+  name: Werner
+  color: "#0f766e"
+  icon:
+  hub: true
+  screenshots: []
+  de:
+    tagline: Dokumentenmanagement mit KI
+    text: >-
+      Werner nimmt alle Dokumente auf – gescannt, hochgeladen oder per E-Mail –, erkennt den Text
+      und macht alles per Volltextsuche auffindbar. Gleichzeitig verwaltet Werner die Benutzer,
+      Kunden, Lieferanten und Kontakte, auf die alle anderen Programme zugreifen.
+    features:
+      - Dokumente aus Scanner, Upload und E-Mail-Eingang
+      - Texterkennung (OCR) und Volltextsuche
+      - Akten, Inboxen und Aufbewahrungsfristen
+      - KI-Chat – stellen Sie Fragen an Ihre Dokumente
+      - Zentrale Benutzer, Rechte und Kontakte für alle Programme
+  en:
+    tagline: Document management with AI
+    text: >-
+      Werner takes in every document – scanned, uploaded or received by email –, recognises the text
+      and makes everything findable through full-text search. It also manages the users, customers,
+      suppliers and contacts that all other products rely on.
+    features:
+      - Documents from scanners, uploads and email inboxes
+      - Text recognition (OCR) and full-text search
+      - Files, inboxes and retention periods
+      - AI chat – ask questions about your documents
+      - Central users, permissions and contacts for all products
+
+- id: renate
+  name: Renate
+  color: "#b45309"
+  icon:
+  connected: true
+  screenshots: []
+  de:
+    tagline: Warenwirtschaft und Lager
+    text: >-
+      Renate begleitet Ihre Vorgänge vom Angebot über Auftrag und Rechnung bis zur Mahnung – mit Lager,
+      Einkauf und E-Rechnung. Kunden und Lieferanten kommen direkt aus Werner, Belege landen automatisch im Archiv.
+    features:
+      - Artikel und Preise
+      - Angebot, Auftrag, Lieferschein, Rechnung und Mahnung
+      - E-Rechnung
+      - Lager und Einkauf
+      - Zahlungsabgleich
+      - Kundenportal
+      - Funktionen je Installation zu- und abschaltbar
+  en:
+    tagline: Inventory and merchandise management
+    text: >-
+      Renate handles your business processes from quote to order, invoice and reminder – including stock,
+      purchasing and e-invoicing. Customers and suppliers come straight from Werner, and documents are archived automatically.
+    features:
+      - Items and prices
+      - Quotes, orders, delivery notes, invoices and reminders
+      - E-invoicing
+      - Stock and purchasing
+      - Payment reconciliation
+      - Customer portal
+      - Features can be switched on and off per installation
+
+- id: manfred
+  name: Manfred
+  color: "#4f46e5"
+  icon:
+  connected: true
+  screenshots: []
+  de:
+    tagline: Inventarisierung
+    text: >-
+      Manfred weiß, welches Gerät wo ist und wer es hat. Ausgaben und Rückgaben werden mit Unterschrift
+      festgehalten, Lizenzen und Zugänge bleiben im Blick – vom ersten Arbeitstag bis zum Offboarding.
+    features:
+      - Inventar von IT und Büroausstattung
+      - Lager
+      - Ausgabe und Rückgabe mit Unterschrift
+      - Lizenzen und Zugänge
+      - On- und Offboarding
+      - Etikettendruck
+  en:
+    tagline: Asset management
+    text: >-
+      Manfred knows which device is where and who has it. Hand-overs and returns are recorded with a
+      signature, and licences and access rights stay in view – from the first working day to offboarding.
+    features:
+      - Inventory of IT and office equipment
+      - Storage
+      - Hand-over and return with signature
+      - Licences and access rights
+      - On- and offboarding
+      - Label printing
+
+- id: hildegard
+  name: Hildegard
+  color: "#be123c"
+  icon:
+  screenshots: []
+  de:
+    tagline: Kundenverwaltung
+    text: >-
+      Hildegard bündelt alles rund um Ihre Kunden: Verträge, Kontingente, Wartung und Auswertungen an einem Ort.
+    features:
+      - Kundenübersicht
+      - Managed-Services- und Stundenkontingente
+      - Wartungscenter
+      - Garantie und Lebenszyklus von Geräten
+      - Fahrzeuge und Fahrtkosten
+      - Auswertungen
+  en:
+    tagline: Customer management
+    text: >-
+      Hildegard brings together everything about your customers: contracts, quotas, maintenance and reports in one place.
+    features:
+      - Customer overview
+      - Managed-services and hour quotas
+      - Maintenance centre
+      - Device warranty and lifecycle
+      - Vehicles and travel costs
+      - Reports
+
+- id: gertrud
+  name: Gertrud
+  color: "#7c3aed"
+  icon:
+  screenshots: []
+  de:
+    tagline: Aufgaben und Projekte
+    text: >-
+      Gertrud organisiert Aufgaben und Projekte auf Kanban-Boards – mit Notizen und Dateien direkt am Projekt.
+    features:
+      - Kanban-Boards
+      - Projekte
+      - Notizen
+      - Dateien am Projekt
+  en:
+    tagline: Tasks and projects
+    text: >-
+      Gertrud organises tasks and projects on Kanban boards – with notes and files right on the project.
+    features:
+      - Kanban boards
+      - Projects
+      - Notes
+      - Files on the project
+
+- id: olaf
+  name: Olaf
+  color: "#2563eb"
+  icon:
+  screenshots: []
+  de:
+    tagline: Backup-Überwachung
+    text: >-
+      Olaf wertet die Statusmeldungen Ihrer Backup-Jobs automatisch aus und schlägt Alarm,
+      wenn eine Sicherung fehlschlägt oder überfällig ist.
+    features:
+      - Automatische Auswertung von Backup-Meldungen per E-Mail
+      - Übersicht über alle Backup-Jobs
+      - Alarm bei fehlgeschlagenen und überfälligen Sicherungen
+      - Wissensdatenbank zur Einrichtung
+  en:
+    tagline: Backup monitoring
+    text: >-
+      Olaf automatically evaluates the status messages of your backup jobs and raises the alarm
+      when a backup fails or is overdue.
+    features:
+      - Automatic evaluation of backup emails
+      - Overview of all backup jobs
+      - Alerts for failed and overdue backups
+      - Knowledge base for setup
+
+- id: norbert
+  name: Norbert
+  color: "#15803d"
+  icon:
+  screenshots: []
+  de:
+    tagline: Monitoring-Dashboard
+    text: >-
+      Norbert bringt die Warnungen aus Fernwartung, Firewalls, Netzwerk, Telefonanlage und Backups auf
+      einen Bildschirm – gemacht für den Fernseher im Büro. Jeden Morgen kommt ein Statusbericht per E-Mail.
+    features:
+      - Alle Warnungen auf einem Bildschirm
+      - Anbindung an Fernwartung, Firewall, Netzwerk und Telefonanlage
+      - Kamerabild bei Bewegung
+      - Täglicher Statusbericht per E-Mail
+  en:
+    tagline: Monitoring dashboard
+    text: >-
+      Norbert brings alerts from remote management, firewalls, network, phone system and backups onto
+      one screen – made for the TV in the office. A status report arrives by email every morning.
+    features:
+      - All alerts on one screen
+      - Connects to remote management, firewall, network and phone system
+      - Camera feed on motion
+      - Daily status report by email

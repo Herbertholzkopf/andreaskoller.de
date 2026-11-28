@@ -1,0 +1,16 @@
+{%- assign t = site.data.t[page.lang] -%}
+{%- if page.lang == 'en' -%}{%- assign pbase = '/en/products/' -%}{%- else -%}{%- assign pbase = '/produkte/' -%}{%- endif -%}
+<main class="wrap">
+  <div class="hero">
+    <h1>{{ page.title }}</h1>
+    <p class="intro">{{ page.intro }}</p>
+  </div>
+  <ul class="products">
+    {%- for p in site.data.products %}
+    <li><a href="{{ pbase }}{{ p.id }}/">{% include icon.html p=p size="md" %}<span><strong>{{ p.name }}</strong><em>{{ p[page.lang].tagline }}</em></span></a></li>
+    {%- endfor %}
+    {%- for a in site.data.apps %}
+    <li><a href="{{ a[page.lang].url }}">{% include icon.html p=a size="md" %}<span><strong>{{ a.name }}</strong><em>{{ a[page.lang].tagline }}</em></span></a></li>
+    {%- endfor %}
+  </ul>
+</main>

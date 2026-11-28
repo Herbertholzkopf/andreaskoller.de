@@ -1,0 +1,21 @@
+{%- assign t = site.data.t[page.lang] -%}
+{%- if page.lang == 'en' -%}{%- assign pbase = '/en/products/' -%}{%- else -%}{%- assign pbase = '/produkte/' -%}{%- endif -%}
+<details class="switcher">
+  <summary aria-label="{{ t.switcher }}" title="{{ t.switcher }}">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g fill="currentColor"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="12" cy="19" r="2"/><circle cx="19" cy="19" r="2"/></g></svg>
+  </summary>
+  <div class="switcher-panel">
+    <p class="switcher-title">{{ t.products }}</p>
+    <ul class="switcher-grid">
+      {%- for p in site.data.products %}
+      <li><a href="{{ pbase }}{{ p.id }}/">{% include icon.html p=p size="md" %}<span>{{ p.name }}</span></a></li>
+      {%- endfor %}
+    </ul>
+    <p class="switcher-title">{{ t.apps }}</p>
+    <ul class="switcher-grid">
+      {%- for a in site.data.apps %}
+      <li><a href="{{ a[page.lang].url }}">{% include icon.html p=a size="md" %}<span>{{ a.name }}</span></a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</details>

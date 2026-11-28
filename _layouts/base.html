@@ -1,0 +1,65 @@
+<!doctype html>
+{%- assign t = site.data.t[page.lang] -%}
+{%- comment -%} Gegenstück in der anderen Sprache: Produktseiten automatisch, sonst `alt` im Kopf der Seite. {%- endcomment -%}
+{%- if page.product -%}
+  {%- capture de_url %}/produkte/{{ page.product }}/{% endcapture -%}
+  {%- capture en_url %}/en/products/{{ page.product }}/{% endcapture -%}
+{%- elsif page.lang == 'en' -%}
+  {%- assign en_url = page.url -%}{%- assign de_url = page.alt | default: '/' -%}
+{%- else -%}
+  {%- assign de_url = page.url -%}{%- assign en_url = page.alt | default: '/en/' -%}
+{%- endif -%}
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.full_title %}{{ page.full_title }}{% else %}{{ page.title }} – Andreas Koller{% endif %}</title>
+  {%- if page.description %}
+  <meta name="description" content="{{ page.description }}">
+  {%- endif %}
+  {%- if page.noindex %}
+  <meta name="robots" content="noindex">
+  {%- endif %}
+  <link rel="alternate" hreflang="de" href="{{ site.url }}{{ de_url }}">
+  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ en_url }}">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header wrap{% if page.wide %} wide{% endif %}">
+    <div class="header-left">
+      {% include switcher.html %}
+      <a class="logo" href="{% if page.lang == 'en' %}/en/{% else %}/{% endif %}" title="{{ t.home }}">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>
+        Andreas Koller<span>.</span>
+      </a>
+    </div>
+    <nav class="lang-switch" aria-label="Sprache / Language">
+      <a href="{{ de_url }}" hreflang="de" lang="de"{% if page.lang == 'de' %} aria-current="page"{% endif %}>DE</a>
+      <a href="{{ en_url }}" hreflang="en" lang="en"{% if page.lang == 'en' %} aria-current="page"{% endif %}>EN</a>
+    </nav>
+  </header>
+
+  {{ content }}
+
+  <footer class="site-footer wrap{% if page.wide %} wide{% endif %}">
+    <span>© Andreas Koller</span>
+    <nav>
+      <a href="{% if page.lang == 'en' %}/en/{% else %}/{% endif %}">{{ t.home }}</a>
+      <a href="{{ t.products_url }}">{{ t.products }}</a>
+      <a href="{{ t.imprint_url }}">{{ t.imprint }}</a>
+      <a href="{{ t.privacy_url }}">{{ t.privacy }}</a>
+    </nav>
+  </footer>
+
+  <script>
+    // App-Umschalter schließen bei Klick daneben oder Escape (funktioniert auch ohne JavaScript).
+    (function () {
+      var d = document.querySelector('.switcher');
+      if (!d) return;
+      document.addEventListener('click', function (e) { if (d.open && !d.contains(e.target)) d.open = false; });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); } });
+    })();
+  </script>
+</body>
+</html>

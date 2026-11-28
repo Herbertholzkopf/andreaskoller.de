@@ -1,0 +1,62 @@
+---
+layout: base
+wide: false
+---
+{%- assign t = site.data.t[page.lang] -%}
+{%- assign p = site.data.products | where: "id", page.product | first -%}
+{%- assign c = p[page.lang] -%}
+{%- if page.lang == 'en' -%}{%- assign pbase = '/en/products/' -%}{%- else -%}{%- assign pbase = '/produkte/' -%}{%- endif -%}
+<main class="wrap product">
+  <div class="product-head">
+    {% include icon.html p=p size="xl" %}
+    <div>
+      <h1>{{ p.name }}</h1>
+      <p class="tagline">{{ c.tagline }}</p>
+    </div>
+  </div>
+
+  <p class="lead">{{ c.text }}</p>
+
+  {%- if p.hub or p.connected %}
+  <p class="note">{% if p.hub %}{{ t.hub_note }}{% else %}{{ t.spoke_note }}{% endif %}</p>
+  {%- endif %}
+
+  <section>
+    <h2 class="eyebrow">{{ t.features }}</h2>
+    <ul class="checklist">
+      {%- for f in c.features %}
+      <li>{{ f }}</li>
+      {%- endfor %}
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="eyebrow">{{ t.screenshots }}</h2>
+    {%- if p.screenshots.size > 0 %}
+    <div class="gallery">
+      {%- for s in p.screenshots %}
+      <figure><img src="{{ s.src }}" alt="{{ s[page.lang] }}" loading="lazy">{% if s[page.lang] %}<figcaption>{{ s[page.lang] }}</figcaption>{% endif %}</figure>
+      {%- endfor %}
+    </div>
+    {%- else %}
+    <p class="muted">{{ t.screenshots_soon }}</p>
+    {%- endif %}
+  </section>
+
+  <section>
+    <h2 class="eyebrow">{{ t.more }}</h2>
+    <ul class="mini-list">
+      {%- for o in site.data.products %}{% unless o.id == p.id %}
+      <li><a href="{{ pbase }}{{ o.id }}/">{% include icon.html p=o size="sm" %}<span>{{ o.name }}</span></a></li>
+      {%- endunless %}{% endfor %}
+    </ul>
+  </section>
+
+  <section>
+    <div class="contact">
+      <h2>{{ t.contact_title }}</h2>
+      <p>{{ t.contact_text }}</p>
+      <a class="button" href="mailto:kontakt@andreaskoller.de?subject={{ p.name }}">kontakt@andreaskoller.de</a>
+    </div>
+  </section>
+</main>
