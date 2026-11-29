@@ -31,8 +31,6 @@ de:
         text: Mit IONOS (Rechenzentren in Deutschland, BSI C5, keine Speicherung der Inhalte) oder STACKIT bleiben Ihre Daten in Deutschland, mit lokalen Modellen sogar im eigenen Netzwerk.
       - title: Vertrauliches bleibt vertraulich
         text: Ist ein Dokument als vertraulich markiert, arbeitet die KI damit nur noch mit Modellen weiter, die Sie dafür freigegeben haben.
-      - title: MCP-kompatibel
-        text: Über MCP-Schnittstellen (Model Context Protocol) binden Sie auf Wunsch auch Ihre eigene KI an die Programme an.
     providers_title: Sie wählen den Anbieter
     groups:
       - label: International
@@ -42,6 +40,10 @@ de:
       - label: Im eigenen Netzwerk
         items: [Ollama, llama.cpp, vLLM]
     providers_note: Dazu jeder Dienst mit OpenAI-kompatibler Schnittstelle.
+    own:
+      label: Ihre eigene KI
+      chip: MCP-kompatibel
+      text: Über MCP-Schnittstellen (Model Context Protocol) binden Sie auf Wunsch auch Ihre eigene KI an die Programme an.
   products_title: Programme
   apps_title: Apps
   contact_title: Ihr Projekt im Kopf?
@@ -83,8 +85,6 @@ en:
         text: With IONOS (data centres in Germany, BSI C5, no storage of content) or STACKIT your data stays in Germany – with local models it even stays on your own network.
       - title: Confidential stays confidential
         text: Once a document is marked as confidential, the AI only continues with models you have approved for confidential data.
-      - title: MCP-compatible
-        text: Through MCP interfaces (Model Context Protocol) you can also connect your own AI to the products if you wish.
     providers_title: You choose the provider
     groups:
       - label: International
@@ -94,6 +94,10 @@ en:
       - label: On your own network
         items: [Ollama, llama.cpp, vLLM]
     providers_note: Plus any service with an OpenAI-compatible API.
+    own:
+      label: Your own AI
+      chip: MCP-compatible
+      text: Through MCP interfaces (Model Context Protocol) you can also connect your own AI to the products if you wish.
   products_title: Products
   apps_title: Apps
   contact_title: Have a project in mind?

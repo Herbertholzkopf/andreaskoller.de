@@ -66,6 +66,11 @@
         </ul>
         {%- endfor %}
         <p class="ai-note">{{ h.ai.providers_note }}</p>
+        <div class="ai-own">
+          <p class="ai-group">{{ h.ai.own.label }}</p>
+          <ul class="chips"><li>{{ h.ai.own.chip }}</li></ul>
+          <p class="ai-note">{{ h.ai.own.text }}</p>
+        </div>
       </div>
     </div>
   </section>

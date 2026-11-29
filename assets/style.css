@@ -362,6 +362,7 @@ section { padding: 28px 0; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
 .chips li { padding: 4px 11px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); font-size: 14px; font-weight: 600; }
 .ai-note { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
+.ai-own { margin-top: 16px; padding-top: 2px; border-top: 1px solid var(--border); }
 
 .products {
   display: grid;
