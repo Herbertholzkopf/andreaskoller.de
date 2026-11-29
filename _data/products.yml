@@ -10,7 +10,7 @@
 
 - id: werner
   name: Werner
-  color: "#0f766e"
+  color: "#d97706"
   icon: /assets/icons/werner.png
   icon_tile: true
   hub: true
