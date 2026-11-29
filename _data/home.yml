@@ -6,26 +6,28 @@ de:
     Datenbasis zusammenarbeiten und sich gut in Ihre bestehenden Systeme einbinden lassen.
   cta: Kontakt aufnehmen
   more_cta: Programme ansehen
-  how_title: So hängt alles zusammen
+  how_title: Ein Ökosystem, das zusammenspielt
   how:
-    - title: Ein Konto für alles
-      text: Benutzer und Rechte werden zentral verwaltet – alle Programme nutzen dieselbe Anmeldung.
-    - title: Gemeinsame Datenbasis
-      text: Kunden, Lieferanten und Kontakte legen Sie einmal an. Dokumente aus allen Programmen landen revisionssicher im zentralen Archiv.
-    - title: Mit einem Klick wechseln
-      text: Über den App-Umschalter oben links springen Sie in jedem Programm direkt zum nächsten.
+    - title: Single Sign-On
+      text: Einmal anmelden, überall angemeldet – beim Wechsel in eine andere Anwendung sind Sie automatisch eingeloggt. Benutzer und Rechte verwalten Sie an einer zentralen Stelle.
+    - title: Einmal erfasst, überall verfügbar
+      text: Kunden, Lieferanten und Kontakte legen Sie nur einmal an – jede Anwendung greift darauf zu. Dokumente aus allen Anwendungen landen revisionssicher im zentralen Archiv.
+    - title: Nahtlos wechseln
+      text: Über den App-Umschalter oben links ist jede andere Anwendung nur einen Klick entfernt – ohne Umweg und ohne erneute Anmeldung.
     - title: Souveränität und Datenschutz
-      text: Die Programme laufen auf Ihrer eigenen Hardware. Ihre Daten bleiben im Haus – ohne Abhängigkeit von fremden Clouds.
+      text: Die Software läuft auf Ihrer eigenen Hardware. Ihre Daten bleiben im Haus – ohne Abhängigkeit von fremden Clouds.
   ai:
     eyebrow: Künstliche Intelligenz
     title: KI in jedem Programm – souverän und nach Ihren Regeln.
     text: >-
       Jedes Programm bringt KI-Funktionen mit, die direkt mit seinen Daten und Funktionen arbeiten. In Werner sucht
       die KI zum Beispiel passende Dokumente heraus, fasst sie zusammen und schlägt Aufgaben oder nächste Schritte vor.
+      Die KI ist ein Angebot, kein Muss: Die Software funktioniert auch komplett ohne – mit KI geht vieles nur schneller
+      und leichter von der Hand.
     points:
       - title: Einmal hinterlegt
         text: API-Schlüssel und Modelle hinterlegen Sie einmal zentral – alle Programme nutzen sie, und die Kosten laufen gesammelt über einen Zugang.
-      - title: Frei in der Wahl
+      - title: Freie Anbieterwahl
         text: Sie sind an keinen Anbieter gebunden und können jederzeit wechseln – oder für verschiedene Aufgaben verschiedene Modelle nutzen.
       - title: Datenhoheit
         text: Mit IONOS (Rechenzentren in Deutschland, BSI C5, keine Speicherung der Inhalte) oder STACKIT bleiben Ihre Daten in Deutschland, mit lokalen Modellen sogar im eigenen Netzwerk.
@@ -48,9 +50,10 @@ de:
   apps_title: Apps
   contact_title: Ihr Projekt im Kopf?
   contact_text: >-
-    Viele dieser Programme sind aus Anfragen von Kunden entstanden. Sie lassen sich genau auf Ihren Betrieb
-    zuschneiden und bleiben trotzdem flexibel genug für andere Unternehmen. Auch die Anbindung an Ihre
-    bestehenden Systeme und Plattformen übernehme ich gern – sprechen Sie mich einfach an.
+    Viele dieser Programme sind aus konkreten Anforderungen aus der Praxis entstanden – und so entwickle ich sie
+    auch weiter: nah an den Abläufen der Unternehmen, die damit arbeiten. Jede Installation lässt sich an Ihren
+    Betrieb anpassen. Gern binde ich auch Ihre bestehenden Systeme und Plattformen an und übernehme Ihre Daten
+    aus bisherigen Programmen, damit Sie nicht bei null anfangen. Sprechen Sie mich einfach an.
   diagram_label: "Werner in der Mitte, verbunden mit Renate, Manfred, Hildegard, Gertrud, Olaf und Norbert"
 en:
   eyebrow: Software for everyday office work
@@ -60,26 +63,28 @@ en:
     and integrate well with the systems you already use.
   cta: Get in touch
   more_cta: See the products
-  how_title: How it all fits together
+  how_title: An ecosystem that works together
   how:
-    - title: One account for everything
-      text: Users and permissions are managed centrally – every product uses the same sign-in.
-    - title: A shared data foundation
-      text: Create customers, suppliers and contacts once. Documents from every product are stored in the central archive in an audit-proof way.
-    - title: Switch with one click
-      text: The app switcher in the top left takes you straight from one product to the next.
+    - title: Single sign-on
+      text: Sign in once, signed in everywhere – when you switch to another application, you are logged in automatically. Users and permissions are managed in one central place.
+    - title: Enter once, use everywhere
+      text: Create customers, suppliers and contacts just once – every application can use them. Documents from all applications are stored in the central archive in an audit-proof way.
+    - title: Switch seamlessly
+      text: With the app switcher in the top left, every other application is just one click away – no detours, no signing in again.
     - title: Sovereignty and privacy
-      text: The products run on your own hardware. Your data stays in-house – with no dependence on third-party clouds.
+      text: The software runs on your own hardware. Your data stays in-house – with no dependence on third-party clouds.
   ai:
     eyebrow: Artificial intelligence
     title: AI in every product – sovereign and on your terms.
     text: >-
       Every product comes with AI features that work directly with its data and functions. In Werner, for example,
       the AI finds relevant documents, summarises them and suggests tasks or next steps.
+      AI is an option, not a requirement: the software works fully without it – AI simply makes many things
+      faster and easier.
     points:
       - title: Set up once
         text: Store API keys and models once, centrally – every product uses them, and costs are billed together through one account.
-      - title: Free to choose
+      - title: Free choice of provider
         text: You are not tied to any provider and can switch at any time – or use different models for different tasks.
       - title: Data sovereignty
         text: With IONOS (data centres in Germany, BSI C5, no storage of content) or STACKIT your data stays in Germany – with local models it even stays on your own network.
@@ -102,7 +107,8 @@ en:
   apps_title: Apps
   contact_title: Have a project in mind?
   contact_text: >-
-    Many of these products started as customer requests. They can be tailored precisely to your business
-    while staying flexible enough for other companies. I am also happy to connect them to the systems and
-    platforms you already use – just get in touch.
+    Many of these products grew out of real-world requirements – and that is how I keep developing them: close to
+    the day-to-day work of the companies that use them. Every installation can be adapted to your business. I am
+    also happy to connect the systems and platforms you already use and to migrate your data from previous
+    software, so you do not have to start from scratch. Just get in touch.
   diagram_label: "Werner at the centre, connected to Renate, Manfred, Hildegard, Gertrud, Olaf and Norbert"
