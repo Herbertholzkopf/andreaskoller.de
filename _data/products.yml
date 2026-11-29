@@ -110,7 +110,7 @@
 - id: hildegard
   name: Hildegard
   color: "#be123c"
-  icon:
+  icon: /assets/icons/hildegard.png
   screenshots: []
   de:
     tagline: Kundenverwaltung
@@ -138,7 +138,7 @@
 - id: gertrud
   name: Gertrud
   color: "#7c3aed"
-  icon:
+  icon: /assets/icons/gertrud.png
   screenshots: []
   de:
     tagline: Aufgaben und Projekte
@@ -162,7 +162,7 @@
 - id: olaf
   name: Olaf
   color: "#2563eb"
-  icon:
+  icon: /assets/icons/olaf.png
   screenshots: []
   de:
     tagline: Backup-Überwachung
