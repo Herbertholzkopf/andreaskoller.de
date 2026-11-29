@@ -2,7 +2,7 @@
 - id: mail-archiv
   name: Mail Archiv
   color: "#0369a1"
-  icon:
+  icon: /assets/icons/mail-archiv.png
   de:
     tagline: Ihr Mail-Archiv für unterwegs
     url: /apps/mail-archiv/
