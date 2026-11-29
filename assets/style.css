@@ -35,8 +35,22 @@
   color-scheme: light;
 }
 
+/* Dunkel: manuell gewählt (data-theme="dark") oder vom System, solange nicht „Hell“ gewählt ist */
+:root[data-theme="dark"] {
+  --bg: #0c0a09;
+  --surface: #1c1917;
+  --text: #f5f5f4;
+  --muted: #a8a29e;
+  --border: #292524;
+  --accent: #2dd4bf;
+  --accent-soft: #134e4a;
+  --accent-text: #042f2e;
+  --line: #44403c;
+  --shadow: 0 1px 2px rgb(0 0 0 / .4), 0 8px 24px rgb(0 0 0 / .3);
+  color-scheme: dark;
+}
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #0c0a09;
     --surface: #1c1917;
     --text: #f5f5f4;
@@ -123,6 +137,38 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .lang-switch a[aria-current] { background: var(--text); color: var(--bg); }
 .lang-switch a:not([aria-current]):hover { color: var(--text); }
+
+.header-right { display: flex; align-items: center; gap: 8px; flex: none; }
+@media (max-width: 400px) {
+  .header-left { gap: 2px; }
+  .header-right { gap: 6px; }
+  .logo { font-size: 15px; padding: 6px; gap: 6px; }
+  .lang-switch a { padding: 3px 9px; }
+}
+@media (max-width: 340px) {
+  .logo svg { display: none; }
+}
+
+/* Darstellung: System / Hell / Dunkel (ein Knopf, schaltet weiter) */
+.theme-toggle {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  cursor: pointer;
+  transition: color .15s ease;
+}
+.theme-toggle[hidden] { display: none; }
+.theme-toggle:hover { color: var(--text); }
+.theme-toggle svg { display: none; }
+:root:not([data-theme]) .theme-toggle .i-system,
+:root[data-theme="light"] .theme-toggle .i-light,
+:root[data-theme="dark"] .theme-toggle .i-dark { display: block; }
 
 /* App-Umschalter (wie in Office) */
 .switcher { position: relative; }
@@ -426,8 +472,9 @@ section { padding: 28px 0; }
   border-radius: 50%;
   background: var(--accent-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.5l2.5 2.5L14 7.5' fill='none' stroke='%230f766e' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 20px no-repeat;
 }
+:root[data-theme="dark"] .checklist li::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.5l2.5 2.5L14 7.5' fill='none' stroke='%232dd4bf' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
 @media (prefers-color-scheme: dark) {
-  .checklist li::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.5l2.5 2.5L14 7.5' fill='none' stroke='%232dd4bf' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+  :root:not([data-theme="light"]) .checklist li::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.5l2.5 2.5L14 7.5' fill='none' stroke='%232dd4bf' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
 }
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
 .gallery figure { margin: 0; }
