@@ -1,6 +1,8 @@
 # Alle Programme der Plattform. Reihenfolge = Reihenfolge auf der Website.
 #
-# icon:        Pfad zum Icon (z. B. /assets/icons/werner.svg). Leer = farbige Kachel mit Anfangsbuchstabe.
+# icon:        Pfad zum Icon (z. B. /assets/icons/werner.png). Leer = farbige Kachel mit Anfangsbuchstabe.
+# icon_tile:   true = Icon mit transparentem Hintergrund, steht auf einer zart getönten Kachel in `color`.
+#              Die Icons sind Fluent Emoji von Microsoft (MIT-Lizenz, Vermerk im Impressum).
 # color:       Farbe der Kachel, solange es kein Icon gibt.
 # hub:         true = Zentrum der Plattform (Werner).
 # connected:   true = nutzt Anmeldung, Kontakte und Dokumente aus Werner.
@@ -9,7 +11,8 @@
 - id: werner
   name: Werner
   color: "#0f766e"
-  icon:
+  icon: /assets/icons/werner.png
+  icon_tile: true
   hub: true
   screenshots: []
   de:
@@ -42,7 +45,8 @@
 - id: renate
   name: Renate
   color: "#b45309"
-  icon:
+  icon: /assets/icons/renate.png
+  icon_tile: true
   connected: true
   screenshots: []
   de:
@@ -77,7 +81,8 @@
 - id: manfred
   name: Manfred
   color: "#4f46e5"
-  icon:
+  icon: /assets/icons/manfred.png
+  icon_tile: true
   connected: true
   screenshots: []
   de:
@@ -111,6 +116,7 @@
   name: Hildegard
   color: "#be123c"
   icon: /assets/icons/hildegard.png
+  icon_tile: true
   screenshots: []
   de:
     tagline: Kundenverwaltung
@@ -139,6 +145,7 @@
   name: Gertrud
   color: "#7c3aed"
   icon: /assets/icons/gertrud.png
+  icon_tile: true
   screenshots: []
   de:
     tagline: Aufgaben und Projekte
@@ -163,6 +170,7 @@
   name: Olaf
   color: "#2563eb"
   icon: /assets/icons/olaf.png
+  icon_tile: true
   screenshots: []
   de:
     tagline: Backup-Überwachung
@@ -188,7 +196,8 @@
 - id: norbert
   name: Norbert
   color: "#15803d"
-  icon:
+  icon: /assets/icons/norbert.png
+  icon_tile: true
   screenshots: []
   de:
     tagline: Monitoring-Dashboard

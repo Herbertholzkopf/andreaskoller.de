@@ -1,6 +1,7 @@
-{%- comment -%} Produkt-Icon: Bild, sobald `icon` gesetzt ist, sonst farbige Kachel mit Anfangsbuchstabe. {%- endcomment -%}
+{%- comment -%} Produkt-Icon: Bild, sobald `icon` gesetzt ist, sonst farbige Kachel mit Anfangsbuchstabe.
+  `icon_tile`: transparentes Icon auf einer zart getönten Kachel in der Farbe des Programms. {%- endcomment -%}
 {%- if include.p.icon -%}
-<img class="icon icon-{{ include.size | default: 'md' }}" src="{{ include.p.icon }}" alt="" width="48" height="48">
+<img class="icon icon-{{ include.size | default: 'md' }}{% if include.p.icon_tile %} icon-tile{% endif %}" src="{{ include.p.icon }}" alt="" width="48" height="48"{% if include.p.icon_tile %} style="--c: {{ include.p.color }}"{% endif %}>
 {%- else -%}
 <span class="icon icon-{{ include.size | default: 'md' }}" style="--c: {{ include.p.color }}" aria-hidden="true">{{ include.p.name | slice: 0 }}</span>
 {%- endif -%}
