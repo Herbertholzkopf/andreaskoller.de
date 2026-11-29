@@ -96,7 +96,10 @@
   <section>
     <div class="contact">
       <h2>{{ h.contact_title }}</h2>
-      <p>{{ h.contact_text }}</p>
+      <p{% if h.contact_close %} class="contact-lead"{% endif %}>{{ h.contact_text }}</p>
+      {%- if h.contact_close %}
+      <p>{{ h.contact_close }}</p>
+      {%- endif %}
       <a class="button" href="mailto:kontakt@andreaskoller.de">kontakt@andreaskoller.de</a>
     </div>
   </section>

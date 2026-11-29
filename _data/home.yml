@@ -22,8 +22,7 @@ de:
     text: >-
       Jedes Programm bringt KI-Funktionen mit, die direkt mit seinen Daten und Funktionen arbeiten. In Werner sucht
       die KI zum Beispiel passende Dokumente heraus, fasst sie zusammen und schlägt Aufgaben oder nächste Schritte vor.
-      Die KI ist ein Angebot, kein Muss: Die Software funktioniert auch komplett ohne – mit KI geht vieles nur schneller
-      und leichter von der Hand.
+      Und wenn Sie lieber ohne KI arbeiten möchten: Die Programme funktionieren auch komplett ohne.
     points:
       - title: Einmal hinterlegt
         text: API-Schlüssel und Modelle hinterlegen Sie einmal zentral – alle Programme nutzen sie, und die Kosten laufen gesammelt über einen Zugang.
@@ -53,7 +52,8 @@ de:
     Viele dieser Programme sind aus konkreten Anforderungen aus der Praxis entstanden – und so entwickle ich sie
     auch weiter: nah an den Abläufen der Unternehmen, die damit arbeiten. Jede Installation lässt sich an Ihren
     Betrieb anpassen. Gern binde ich auch Ihre bestehenden Systeme und Plattformen an und übernehme Ihre Daten
-    aus bisherigen Programmen, damit Sie nicht bei null anfangen. Sprechen Sie mich einfach an.
+    aus bisherigen Programmen, damit Sie nicht bei null anfangen.
+  contact_close: Melden Sie sich gern – auch wenn es erst eine grobe Idee ist.
   diagram_label: "Werner in der Mitte, verbunden mit Renate, Manfred, Hildegard, Gertrud, Olaf und Norbert"
 en:
   eyebrow: Software for everyday office work
@@ -79,8 +79,7 @@ en:
     text: >-
       Every product comes with AI features that work directly with its data and functions. In Werner, for example,
       the AI finds relevant documents, summarises them and suggests tasks or next steps.
-      AI is an option, not a requirement: the software works fully without it – AI simply makes many things
-      faster and easier.
+      And if you would rather work without AI: the products work perfectly well without it too.
     points:
       - title: Set up once
         text: Store API keys and models once, centrally – every product uses them, and costs are billed together through one account.
@@ -110,5 +109,6 @@ en:
     Many of these products grew out of real-world requirements – and that is how I keep developing them: close to
     the day-to-day work of the companies that use them. Every installation can be adapted to your business. I am
     also happy to connect the systems and platforms you already use and to migrate your data from previous
-    software, so you do not have to start from scratch. Just get in touch.
+    software, so you do not have to start from scratch.
+  contact_close: Feel free to get in touch – even if it is just a rough idea so far.
   diagram_label: "Werner at the centre, connected to Renate, Manfred, Hildegard, Gertrud, Olaf and Norbert"
