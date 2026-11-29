@@ -25,7 +25,7 @@
         <line x1="50" y1="50" x2="{{ xs[forloop.index0] }}" y2="{{ ys[forloop.index0] }}" />
         {%- endfor %}
       </svg>
-      <a class="eco-node eco-hub" href="{{ pbase }}{{ hub.id }}/" style="left: 50%; top: 50%">
+      <a class="eco-node eco-hub" href="{{ pbase }}{{ hub.id }}/" style="left: 50%; top: 50%; --hub: {{ hub.color }}">
         {% include icon.html p=hub size="xl" %}<span class="label">{{ hub.name }}</span>
       </a>
       {%- for p in spokes limit: 6 %}

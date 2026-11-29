@@ -309,7 +309,7 @@ a:hover { text-decoration-thickness: 2px; }
   height: 150px;
   translate: -50% -50%;
   border-radius: 50%;
-  background: radial-gradient(circle, color-mix(in srgb, var(--accent) 22%, transparent), transparent 70%);
+  background: radial-gradient(circle, color-mix(in srgb, var(--hub, var(--accent)) 22%, transparent), transparent 70%);
   z-index: -1;
 }
 @media (max-width: 420px) {

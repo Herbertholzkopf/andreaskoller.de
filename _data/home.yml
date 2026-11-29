@@ -31,6 +31,8 @@ de:
         text: Mit IONOS (Rechenzentren in Deutschland, BSI C5, keine Speicherung der Inhalte) oder STACKIT bleiben Ihre Daten in Deutschland, mit lokalen Modellen sogar im eigenen Netzwerk.
       - title: Vertrauliches bleibt vertraulich
         text: Ist ein Dokument als vertraulich markiert, arbeitet die KI damit nur noch mit Modellen weiter, die Sie dafür freigegeben haben.
+      - title: MCP-kompatibel
+        text: Über MCP-Schnittstellen (Model Context Protocol) binden Sie auf Wunsch auch Ihre eigene KI an die Programme an.
     providers_title: Sie wählen den Anbieter
     groups:
       - label: International
@@ -81,6 +83,8 @@ en:
         text: With IONOS (data centres in Germany, BSI C5, no storage of content) or STACKIT your data stays in Germany – with local models it even stays on your own network.
       - title: Confidential stays confidential
         text: Once a document is marked as confidential, the AI only continues with models you have approved for confidential data.
+      - title: MCP-compatible
+        text: Through MCP interfaces (Model Context Protocol) you can also connect your own AI to the products if you wish.
     providers_title: You choose the provider
     groups:
       - label: International
